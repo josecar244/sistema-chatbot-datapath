@@ -1,0 +1,10 @@
+# Dependencias del Frontend Streamlit
+
+# Framework de UI
+streamlit==1.53.0 #Esta es la ultima version de streamlit
+
+# HTTP requests para comunicarse con la API
+requests==2.31.0
+
+# Utilidades
+python-dotenv==1.0.0

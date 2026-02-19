@@ -1,0 +1,19 @@
+# --- Framework Web (API) ---
+fastapi>=0.115.4
+uvicorn[standard]>=0.33.0
+pydantic>=2.10.0
+gunicorn>=23.0.0  # Recomendado para producción en 2026
+
+# --- Inteligencia Artificial (Stack Gemini) ---
+langchain-google-genai>=2.0.8
+langchain>=0.3.10
+langchain-core>=0.3.20
+langchain-community>=0.3.12
+
+# --- Base de Datos ---
+supabase>=2.11.0
+
+# --- Utilidades ---
+python-dotenv>=1.0.1
+numpy>=2.1.0  # Optimizado para Python 3.13
+httpx>=0.28.0 # Reemplazo moderno y asíncrono para requests
